@@ -1,5 +1,5 @@
 {
-    "version": "1.5.1",
-    "changelog": "Adjusted various birdhouses that were floating, or otherwise positioned incorrectly -- this includes the one IOI has officially fixed. Removed blobs folder used for a UCP fix.",
+    "version": "1.5.2",
+    "changelog": "ACTUALLY removed the blobs folder, which was still being referenced in the manifest. Oops.",
     "url": "https://app.box.com/index.php?rm=box_download_shared_file&shared_name=26jto5t5s8xv77bbrdm3tsfk1fvif6fc&file_id=f_2190363165377"
 }
